@@ -1,0 +1,589 @@
+*{
+    margin: 0;
+}
+.ota{
+    width: 100%;
+    height: 770px;
+    /* border: 2px solid black; */
+    background-color: #F9FCFF;
+}
+.menu{
+    width: 100%;
+    height: 70px;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.mmn{
+    width: 200px;
+    height: 100%;
+    /* border: 1px solid red; */
+}
+.ulli{
+    width: 540px;
+    height: 100%;
+    /* border: 1px solid black; */
+    padding: 15px;
+}
+.ul{
+    display: flex;
+    list-style: none;
+}
+li > a {
+    text-decoration: none;
+    margin: 0 25px;
+    color: black;
+    transition: all 0.2s linear;
+}
+li > a:hover{
+    color: #7872B9;
+}
+.btn{
+    width: 240px;
+    height: 50px;
+    border: 2px solid #7872B9;
+    border-radius: 20px;
+    color: #7872B9;
+    transition: all 0.5s linear;
+}
+.btn:hover{
+    color: blue;
+    border: 2px solid blue;
+}
+.btt{
+    width: 250px;
+    height: 60px;
+    /* border: 1px solid black; */
+}
+.menu1{
+    width: 100%;
+    height: auto;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+}
+.keyngs{
+    width: 100%;
+    height: 600px;
+    /* border: 2px solid black; */
+    margin-top: 100px;
+}
+.bola{
+    width: 700px;
+    height: 600px;
+    /* border: 1px solid black; */
+}
+.bola1{
+    width: 570px;
+    height: 600px;
+    /* border: 1px solid black; */
+}
+.q1{
+    font-family: Montserrat;
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 44px;
+line-height: 130%;
+letter-spacing: 2%;
+color: #7872B9;
+}
+.q2{
+    font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 40px;
+line-height: 140%;
+letter-spacing: 2%;
+padding-top: 10px;
+}
+.btn1{
+    font-family: Montserrat;
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 2%;
+text-align: center;
+width: 380px;
+height: 70px;
+background-color: #7872B9;
+color: white;
+border: 0;
+border-radius: 25px;
+transition: all 0.5s ease-in-out;
+margin-top: 90px;
+}
+.btn1:hover{
+    box-shadow: 15px 15px 15px 10px #CDE1FF;
+
+}
+.q3{
+    font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 26px;
+line-height: 140%;
+letter-spacing: 2%;
+padding-top: 40px;
+
+}
+.im1{
+    margin-left: 190px;
+    margin-top: 20px;
+}
+.ota2{
+    width: 100%;
+    height: 790px;
+    /* border: 1px solid black; */
+}
+.bolaa{
+    width: 100%;
+    height: 550px;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-between;
+    margin-top: 80px;
+}
+.a1{
+    font-family: Montserrat;
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 40px;
+line-height: 130%;
+letter-spacing: 2%;
+text-align: center;
+color: #7872B9;
+padding-top: 80px;
+}
+.card{
+    width: 380px;
+    height: 410px;
+    margin-top: 40px;
+    border: 1px solid white;
+}
+.card1{
+    width: 380px;
+    height: 460px;
+    /* border: 1px solid black; */
+    margin-top: 40px;
+}
+.pasi{
+    width: 380px;
+    height: 300px;
+    /* border: 1px solid black; */
+    margin-top: 110px;
+    border-radius: 20px;
+    background-color: #EBF5FF;
+    position: relative;
+}
+.pasi1{
+    width: 380px;
+    height: 350px;
+    /* border: 1px solid black; */
+    margin-top: 110px;
+    border-radius: 20px;
+    background-color: #EBF5FF;
+    position: relative;
+}
+.psa{
+    position: absolute;
+    top: -110px;
+    left: 76px;
+}
+.a2{
+    font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 24px;
+line-height: 150%;
+letter-spacing: 2%;
+text-align: center;
+padding-top: 140px;
+
+}
+.a3{
+    font-family: Montserrat;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 140%;
+letter-spacing: 1%;
+text-align: center;
+
+}
+.ota3{
+    width: 100%;
+    height: 610px;
+    /* border: 1px solid black; */
+    background-color: #F9FCFF;
+    margin-top: 30px;
+}
+.w1{
+    font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 24px;
+line-height: 140%;
+letter-spacing: 1%;
+text-align: center;
+padding-top: 90px;
+
+}
+.w2{
+    font-family: Montserrat;
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 40px;
+line-height: 130%;
+letter-spacing: 2%;
+text-align: center;
+color: #7872B9;
+}
+.w3{
+    font-family: Montserrat;
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+line-height: 140%;
+letter-spacing: 1%;
+text-align: center;
+
+}
+.btgr{
+    width: 100%;
+    height: 150px;
+    /* border: 1px solid black; */
+    margin-top: 100px;
+}
+.dbbt{
+    width: 100%;
+    height: 75px;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.ntb{
+    width: 160px;
+    height: 50px;
+    border: 1px solid #7872B9;
+    border-radius: 20px;
+    font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+line-height: 120%;
+letter-spacing: 2%;
+text-align: center;
+color: #7872B9;
+background-color: white;
+
+}
+.ntb1{
+    width: 180px;
+    height: 50px;
+    border: 1px solid #7872B9;
+    border-radius: 25px;
+    font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+line-height: 120%;
+letter-spacing: 2%;
+text-align: center;
+color: #7872B9;
+background-color: white;
+
+}
+.ntb2{
+    width: 220px;
+    height: 50px;
+    border: 1px solid #7872B9;
+    border-radius: 25px;
+    font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+line-height: 120%;
+letter-spacing: 2%;
+text-align: center;
+background-color: #7872B9;
+color: white;
+
+}
+.ntb3{
+    width: 160px;
+    height: 50px;
+    border: 1px solid #7872B9;
+    border-radius: 25px;
+    font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+line-height: 120%;
+letter-spacing: 2%;
+text-align: center;
+background-color: white;
+color: #7872B9;
+
+}
+.ntb4{
+    width: 180px;
+    height: 50px;
+    border: 1px solid #7872B9;
+    border-radius: 25px;
+    font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+line-height: 120%;
+letter-spacing: 2%;
+text-align: center;
+background-color: white;
+color: #7872B9;
+
+}
+.ntb5{
+    width: 330px;
+    height: 50px;
+    border: 1px solid #7872B9;
+    border-radius: 25px;
+    font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+line-height: 120%;
+letter-spacing: 2%;
+text-align: center;
+background-color: #7872B9;
+color: white;
+
+}
+.ntb6{
+    width: 200px;
+    height: 50px;
+    border: 1px solid #7872B9;
+    border-radius: 25px;
+    font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+line-height: 120%;
+letter-spacing: 2%;
+text-align: center;
+background-color: #7872B9;
+color: white;
+
+}
+.ntbb{
+    width: 360px;
+    height: 50px;
+    border: 1px solid #7872B9;
+    font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+line-height: 120%;
+letter-spacing: 2%;
+text-align: center;
+background-color: #7872B9;
+border-radius:25px;
+color: white;
+
+}
+.ntbb1{
+    width: 220px;
+    height: 50px;
+    border: 1px solid #7872B9;
+    font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+line-height: 120%;
+letter-spacing: 2%;
+text-align: center;
+background-color: white;
+border-radius:25px;
+color: #7872B9;
+
+}
+.ntbb2{
+    width: 265px;
+    height: 50px;
+    border: 1px solid #7872B9;
+    font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+line-height: 120%;
+letter-spacing: 2%;
+text-align: center;
+background-color: #7872B9;
+border-radius:25px;
+color: white;
+
+}
+.ntbb3{
+    width: 350px;
+    height: 50px;
+    border: 1px solid #7872B9;
+    font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+line-height: 120%;
+letter-spacing: 2%;
+text-align: center;
+background-color: white;
+border-radius:25px;
+color: #7872B9;
+
+}
+.ntbb4{
+    width: 210px;
+    height: 50px;
+    border: 1px solid #7872B9;
+    font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+line-height: 120%;
+letter-spacing: 2%;
+text-align: center;
+background-color: white;
+border-radius:25px;
+color: #7872B9;
+
+}
+.ota4{
+    width: 100%;
+    height: auto;
+    /* border: 1px solid black; */
+    margin-top: 100px;
+}
+.bbb{
+    width: 100%;
+    height: 800px;
+    /* border: 1px solid black; */
+    padding: 20px;
+}
+.e1{
+    font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 24px;
+line-height: 140%;
+letter-spacing: 1%;
+
+}
+.e2{
+    font-family: Montserrat;
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 40px;
+line-height: 130%;
+letter-spacing: 2%;
+color: #7872B9;
+
+}
+.e3{
+    font-family: Montserrat;
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+line-height: 140%;
+letter-spacing: 1%;
+
+}
+.kit{
+    width: 100%;
+    height: 190px;
+    /* border: 1px solid black; */
+    margin-top: 50px;
+    border-radius: 20px;
+    background-color: #EBF5FF;
+    display: flex;
+    align-items: center;
+}
+.kit1{
+    width: 100%;
+    height: 190px;
+    /* border: 1px solid black; */
+    margin-left: 50px;
+    margin-top: 50px;
+    border-radius: 20px;
+    background-color: #EBF5FF;
+    padding: 40px;
+}
+.e4{
+    font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 24px;
+line-height: 140%;
+letter-spacing: 1%;
+
+}
+.e5{
+    font-family: Montserrat;
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+line-height: 140%;
+letter-spacing: 1%;
+
+}
+.immm{
+    width: auto;
+    height: auto;
+    margin-left: 50px;
+}
+.jiji{
+    width: 400px;
+    height: auto;
+    /* border: 1px solid black; */
+    margin-left: 100px;
+}
+.e6{
+    font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 24px;
+line-height: 140%;
+letter-spacing: 1%;
+margin-left: 75px;
+}
+.e7{
+    font-family: Montserrat;
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+line-height: 140%;
+letter-spacing: 1%;
+margin-left: 75px;
+
+}
+.kit2{
+   width: 100%;
+    height: 190px;
+    /* border: 1px solid black; */
+    margin-top: 50px;
+    border-radius: 20px;
+    background-color: #EBF5FF;
+    padding: 40px;
+}
+.kit3{
+    width: 100%;
+    height: 190px;
+    /* border: 1px solid black; */
+    margin-top: 50px;
+    border-radius: 20px;
+    background-color: #EBF5FF;
+    display: flex;
+    align-items: center;
+    margin-left: 50px;
+}
+
